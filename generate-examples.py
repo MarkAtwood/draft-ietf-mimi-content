@@ -410,7 +410,7 @@ if __name__ == "__main__":
         sender=alice, room=room,
         replaces=None, topic=b'',
         expires=None, relative_expires=False,
-        reply_to=None, body=part)
+        reply_to=message_ids["original"], body=part)
 
     # MULTIPART-3 MESSAGE
     #   GIF related parts

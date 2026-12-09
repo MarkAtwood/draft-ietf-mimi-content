@@ -1,13 +1,14 @@
 # MULTIPART-2
-# message ID = h'01d65918c6c51c8e76546337276ae6f4
-#                bfd873d867d5cb57c76bcdca3d999dd7'
+# message ID = h'0146b1e34b4dbb01ba6c5784a2efe2b7
+#                41f67f11fb8a39031689ab9a14b2f398'
 # timestamp  = not specified in example
 [
   h'8528dc2d92e4f1944d62042907ab94d0', # salt
   null,                                # replaces
   h'',                                 # topicId
   null,                                # expires = never
-  null,                                # inReplyTo
+  h'017ce54837404c3696e0c747b985cb17   # inReplyTo =
+    2716d0ed0a3d249ca63ace7d82a096f4', #   Original
   {                                    # extensions
     1: "mimi://example.com/u/alice-smith",
     2: "mimi://example.com/r/engineering_team"
